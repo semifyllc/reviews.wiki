@@ -1,6 +1,6 @@
 Trying to find an established white label SEO Company online can be a difficult journey. There are many companies to choose from, but the vast majority are offshore and offer discounted search engine optimization services fulfilled in the Philippines are in India.
 
- If you're looking for an onshore option, with resources in the United States, Semify is one company you will want to check out. With over 12 years experience in the search engine optimization business, Semper Fi has been around the block and has seen industry evolve as Google has updated their algorithm and techniques for ranking online.
+ If you're looking for an onshore option, with resources in the United States, Semify is one company you will want to check out. With over 12 years experience in the search engine optimization business, Semify has been around the block and has seen industry evolve as Google has updated their algorithm and techniques for ranking online.
 
  However, reading a few Semify reviews online is not the end of the story for evaluating a digital marketing company.  Due diligence requires a much deeper dive to understand how an online agency actually fulfills work. Additionally, when you outsource search engine optimization, you are entering into a partnership with another firm and you need to be confident that the needs of your class will be back.
 
